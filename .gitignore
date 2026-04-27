@@ -1,0 +1,61 @@
+# Build outputs
+bin/
+obj/
+out/
+publish/
+
+# Visual Studio / Rider
+.vs/
+.idea/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.ncb
+*.opendb
+*.VC.db
+*.VC.VC.opendb
+
+# NuGet
+*.nupkg
+*.snupkg
+.nuget/
+packages/
+project.lock.json
+project.fragment.lock.json
+artifacts/
+
+# Test results & coverage
+TestResults/
+coverage/
+*.trx
+*.coverage
+*.coveragexml
+lcov.info
+
+# Playwright
+playwright-report/
+test-results/
+playwright/.cache/
+
+# dotnet tools
+.dotnet/
+.config/dotnet-tools.json.lock
+
+# Environment & secrets — never commit credentials
+appsettings.*.local.json
+*.env
+.env
+.env.*
+secrets.json
+**/appsettings.Production.json
+**/appsettings.Staging.json
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log
+logs/
